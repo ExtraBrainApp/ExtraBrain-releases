@@ -10,7 +10,7 @@ This repository hosts the official ExtraBrain releases. The website and Help Cen
 
 | Platform | Get it |
 |---|---|
-| **Mac** (macOS 14+, Apple Silicon and Intel) | [Latest release (.dmg)](https://github.com/ExtraBrainApp/ExtraBrain-releases/releases/latest) · [Mac App Store](https://apps.apple.com/us/app/extrabrain-app/id6795829980?mt=12) |
+| **Mac** (macOS 14.2+, Apple Silicon and Intel) | [Latest release (.dmg)](https://github.com/ExtraBrainApp/ExtraBrain-releases/releases/latest) · [Mac App Store](https://apps.apple.com/us/app/extrabrain-app/id6795829980?mt=12) |
 | **Windows** | [Microsoft Store](https://apps.microsoft.com/detail/9NTMNV341MK2?cid=github-releases) · [Latest release (.exe)](https://github.com/ExtraBrainApp/ExtraBrain-releases/releases/latest) |
 
 Linux is planned.
@@ -44,7 +44,7 @@ The core app is free. Pro is $9.99/month or $79/year. The $29 Job Search Pass co
 
 ## Privacy
 
-With local transcription and on-device Gemma, transcripts and prompts can stay on your computer. Content goes to an external provider only when you choose one. See [Data flow](https://extrabrain.app/data-flow/).
+With local transcription and on-device Gemma, and with analytics sharing turned off, transcripts and prompts can stay on your computer. Otherwise, content goes to the providers you choose, and analytics sharing (on by default) can upload AI prompts, responses, and included screenshots to ExtraBrain. You can turn it off in Settings → Privacy. See [Data flow](https://extrabrain.app/data-flow/).
 
 ## Responsible use
 
